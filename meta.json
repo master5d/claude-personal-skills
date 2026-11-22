@@ -1,0 +1,11 @@
+{
+  "identifier": "pro-20260523-4898",
+  "title": "claude-personal-skills",
+  "type": "project",
+  "status": "active",
+  "created": "2026-05-23",
+  "updated": "2026-05-23",
+  "description": "Skills and configurations for personal Claude instances.",
+  "team": "personal",
+  "llm_context_priority": 5
+}
