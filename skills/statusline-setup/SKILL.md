@@ -32,9 +32,9 @@ scoop install jq
 
 The `settings.json` command must explicitly add jq to PATH since Claude Code doesn't inherit the full shell PATH:
 ```json
-"PATH=\"/c/Users/sasha/scoop/apps/jq/1.8.1:$PATH\" bash \"$HOME/.claude/statusline-command.sh\""
+"PATH=\"<jq-directory-in-bash-syntax>:$PATH\" bash \"$HOME/.claude/statusline-command.sh\""
 ```
-Adjust the path to match where scoop installed jq (`scoop which jq`).
+Find the actual executable with `command -v jq` in Bash or `(Get-Command jq -ErrorAction Stop).Source` in PowerShell. Convert its parent directory to the path syntax accepted by the configured Bash.
 
 ### 2. Write the script
 
@@ -42,13 +42,13 @@ Copy `references/statusline-command.sh` to `~/.claude/statusline-command.sh` (ma
 
 ### 3. Wire settings.json
 
-Edit `~/.claude/settings.json` — add/update the `statusLine` block:
+Back up the existing `~/.claude/settings.json`. Parse it and update only `statusLine`, preserving every other setting. Re-read and compare the result:
 
 ```json
 {
   "statusLine": {
     "type": "command",
-    "command": "PATH=\"/c/Users/sasha/scoop/apps/jq/1.8.1:$PATH\" bash \"$HOME/.claude/statusline-command.sh\""
+    "command": "PATH=\"<jq-directory-in-bash-syntax>:$PATH\" bash \"$HOME/.claude/statusline-command.sh\""
   }
 }
 ```
@@ -62,6 +62,8 @@ If jq is on PATH already (Linux/macOS), simplify to:
   }
 }
 ```
+
+Feed the sample JSON below through the configured command, then open Claude Code and verify the footer. Report separately if only the JSON fixture was checked.
 
 ## State file
 

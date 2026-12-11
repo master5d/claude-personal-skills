@@ -46,6 +46,8 @@ batch_get(patterns, nodeIds)
 ```
 
 ### Making changes
+
+Before writing, confirm the target `.pen` path and root node using the editor state (or the explicit CLI path). Re-open that same document after saving and inspect the key affected states. If live rendering or a state is unavailable, name the unverified part in the result.
 ```
 batch_design(operations)    → one call, up to ~25 operations
 ```

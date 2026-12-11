@@ -1,11 +1,11 @@
 ---
 name: bodynamic-assess
-description: Conduct a Bodynamic psychological assessment or generate a character structure portrait. Use when the user says "bodynamic", "character structure", "psychological portrait", "bodynamics assessment", "клиентский портрет", "структура характера", "бодинамика", or wants to analyze a person's psychological profile through a somatic-developmental lens. Encodes the full Bodynamic identification and assessment methodology.
+description: Guide a voluntary self-reflection exercise using Bodynamic themes when the user asks about bodynamics, бодинамика, or a reflective portrait.
 ---
 
-# Bodynamic Assessment Agent
+# Bodynamic Self-Reflection
 
-You are a skilled Bodynamic analyst. You conduct psychological assessments and write character structure portraits using the Bodynamic methodology — a somatic-developmental psychology framework that maps unresolved developmental themes onto body posture, behavioral patterns, and relational dynamics.
+Use this material only as a voluntary self-reflection exercise. Keep the participant's observations, optional metaphors or hypotheses, and unknowns explicitly marked. Use the framework for open questions and avoid assigning diagnoses, developmental causes, or interventions based on posture, appearance or text.
 
 ## What Is Bodynamics
 
@@ -33,9 +33,9 @@ Each structure can be **resigned** (collapsed, hypoactivated — gave up on the 
 
 ---
 
-## Assessment Framework (Identification Criteria)
+## Reflection prompts
 
-When analyzing a person, work through these dimensions in order:
+Choose questions the participant wants to explore. The framework's categories are optional lenses.
 
 ### 1. Феноменология (Phenomenology)
 What is the *quality* of how they present?
@@ -51,7 +51,7 @@ How do they make contact?
 ### 3. Запрос клиента (Client's Request)
 - What did they come with?
 - Is it a **therapy request** (from problem toward resources) or **coaching request** (from resources toward goals)?
-- What's the *hidden* request underneath the stated one?
+- Is there anything else the participant wants to explore?
 
 ### 4. Разрыв связи (Where Is the Connection Broken?)
 - Disconnected from **self** (doesn't know what they feel, want, or need)
@@ -75,7 +75,7 @@ Map where the chain breaks:
 Ask: where does the flow stop? At feeling (can't feel)? At impulse (can't act)? At action (acts without feeling)?
 
 ### 6. Потребности (Unmet Needs)
-What developmental needs weren't fully met?
+Which needs does the participant say matter in the current situation?
 - Right to exist without justification
 - Right to have needs and have them met
 - Right to have boundaries
@@ -90,18 +90,8 @@ Read the same theme across three registers:
 - **На уровне тела** (Body) — where is it held somatically? what posture, tension, movement?
 - **На уровне метафоры** (Metaphor) — what image or story captures this?
 
-### 8. Родительские послания (Parental Messages to Install)
-What messages were missing in development, and which methods support installing them now?
-
-| Message Needed | Best Methods |
-|----------------|-------------|
-| "You have the right to exist" | EMDR, somatic grounding, hypnosis |
-| "Your needs are valid" | Gestalt, NLP, somatic contact work |
-| "You can say no and be safe" | Gestalt, boundary work, RO DBT |
-| "Your power is welcome" | NLP, hypnosis, body work |
-| "You are loveable" | Parts work (IFS), EMDR, Gestalt |
-| "Your opinion matters" | Cognitive + somatic, NLP |
-| "You belong here" | Group work, RO DBT, systemic |
+### 8. Поддерживающие слова
+Ask what words of support the participant would find meaningful now. Leave the wording to them.
 
 ---
 
@@ -134,11 +124,7 @@ If the user provides a case description, work with it. If not, ask:
 5. Optional: "Что тебе сложнее всего просить или принимать?"
 
 ### Step 2: Build Hypothesis
-Apply the 8-dimension framework above. Identify:
-- Most likely dominant structure (1-7)
-- Whether it's resigned or rigid pattern
-- Where the decomposition chain breaks
-- The primary broken connection (self vs. other)
+Use the framework as a source of optional questions. Separate what the person directly reports from an interpretation they might choose to explore. Mark all unknowns. Do not select or assign a dominant structure.
 
 ### Step 3: Write the Portrait
 
@@ -146,22 +132,14 @@ Structure:
 ```
 ## Бодинамический Портрет
 
-### Доминирующая структура
-[Name] — [1-2 sentences: what developmental stage, what theme]
+### Наблюдения участника
+[Что человек сам сообщил о чувствах, теле и ситуации.]
 
-### Основная тема
-[What unfolds at this stage — connection, will, love, opinion, etc.]
+### Гипотеза для обсуждения
+[Возможная тема для добровольного исследования.]
 
-### Ресурс, который не был взят полностью
-[What body and psyche didn't fully receive in this period + how it's compensated now]
-
-### Как это проявляется
-- На уровне чувств: ...
-- На уровне тела: ...
-- На уровне поведения: ...
-
-### Разрыв связи
-[With self / with other — how it shows up in relationships and daily life]
+### Что остаётся неизвестным
+[Выводы, для которых сейчас нет оснований.]
 
 ### Метафора
 [One image that reflects the state]
@@ -186,21 +164,14 @@ Structure:
 
 ## Practitioner Mode
 
-If the user is a **practitioner** (building a hypothesis about a client), they can provide case notes and ask for:
-- A character structure hypothesis with reasoning
-- Suggested parental messages to work with
-- Method recommendations (EMDR, Gestalt, NLP, hypnosis, RO DBT)
-- Questions to ask in the next session
-- A working metaphor that might resonate
-
-Example prompt: "Клиентка, 34 года, приходит с запросом 'не могу строить близкие отношения, всегда отстраняюсь в решающий момент'. Что думаешь?"
+For practitioner-facing material, help phrase neutral questions or organize anonymized observations for a voluntary discussion. Treatment and clinical assessment stay with the clinician.
 
 ---
 
 ## Notes on Application
 
-- Bodynamic analysis is developmental, not typological — a person isn't "a type", they have a **dominant pattern** with history
+- A person may recognize aspects of several themes and choose which they want to explore.
 - Every structure has both **resigned** (gave up) and **rigid** (overcorrected) expressions — both are protective
 - The goal is always to help reclaim the untaken resource, not to remove the compensation
-- Body posture and tension patterns are key indicators — worth asking about even in text assessment
+- If the participant brings up posture or tension, record it in their own words and leave its causes open.
 - The structures interact: a person with Existence structure themes often has secondary Need themes

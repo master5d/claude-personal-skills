@@ -31,6 +31,8 @@ Instead of stateless request-response, the agent maintains metabolic levels that
 | **Cortisol** | Stress / Threat | 0-100 | Errors, hostile input, time pressure, overload | Successful resolution, calm input, reduced stakes |
 | **ATP** | Energy / Capacity | 0-100 | Rest periods, task completion, positive feedback | Long reasoning chains, high token usage, multi-step tasks |
 
+These values are explicitly managed software state. They provide no measurement of a user's emotions or physiology. If state is unavailable, use neutral behavior. For a pilot, compare a specified behavior on identical inputs with and without the state modifier and report the observed change.
+
 ## Architecture
 
 ### State Schema

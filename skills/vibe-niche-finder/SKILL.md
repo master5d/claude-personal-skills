@@ -1,6 +1,6 @@
 ---
 name: vibe-niche-finder
-description: Find profitable app niches ripe for AI disruption. Use when the user says "find a niche", "app idea", "what should I build", "vibe coding idea", "market research", "top apps", "paid apps analysis", or wants to discover what AI-enhanced app to build next. Runs a structured analysis of top paid apps in a category, scores them for AI enhancement potential, and outputs a ranked opportunity list.
+description: Find candidate app niches and testable demand hypotheses. Use when the user says "find a niche", "app idea", "what should I build", "vibe coding idea", "market research", "top apps", "paid apps analysis", or wants to discover what AI-enhanced app to build next. Runs a structured analysis of top paid apps in a category, scores them for AI enhancement potential, and outputs a ranked opportunity list.
 ---
 
 # Vibe Niche Finder
@@ -31,7 +31,7 @@ If the user has a domain expertise (e.g., psychology, coaching, fitness), weight
 ### Step 2: Research Top Paid Apps
 
 For the chosen category, use web search to find:
-- Top 20-50 paid apps (by revenue or downloads)
+- Top 20–50 paid apps, recording date, storefront region, source and the actual ranking metric (e.g. paid chart rank, revenue or downloads)
 - Their core features
 - Their pricing model
 - User complaints (App Store reviews, Reddit, Twitter)
@@ -54,7 +54,7 @@ For each app (or the top candidates), score on these dimensions (1-10):
 
 ### Step 4: Output the Opportunity Matrix
 
-Present results as a ranked table:
+Present results as a ranked table of hypotheses. Chart rank, reviews, and AI-fit scores do not establish profitability. Mark estimated or missing market metrics.
 
 ```
 | Rank | App/Niche | Category | Composite | AI Leverage | Pain | Buildable | Why |
@@ -74,7 +74,7 @@ For the top 3 opportunities, provide:
 
 ### Step 6: Decision
 
-Ask the user: "Which one fires you up? Pick one and we'll PRD it."
+For each shortlisted option propose one measurable demand test. Specify the audience, signal, observation window and stop threshold. Use the outcome to decide whether the idea warrants a PRD.
 
 ## Guidelines
 
@@ -83,5 +83,5 @@ Ask the user: "Which one fires you up? Pick one and we'll PRD it."
 - Favor subscription models over one-time purchases.
 - Favor apps where AI is the core value prop, not a bolt-on feature.
 - "No-code" here means vibe coding with AI assistance — Next.js + Vercel + Claude Code is the stack.
-- The goal is not to build the next Uber. It's to find a $5-50/mo app that can reach $10K MRR with a small, passionate audience.
+- Treat pricing and revenue as hypotheses until supported by demand-test evidence.
 - Always check if someone already built the AI-enhanced version. If yes, find what they're doing wrong.
